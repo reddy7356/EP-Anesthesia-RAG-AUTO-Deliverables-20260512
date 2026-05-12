@@ -1,0 +1,255 @@
+{
+  "summary": {
+    "total": 27,
+    "verified": 27,
+    "suspicious": 0,
+    "hallucinated": 0,
+    "skipped": 0,
+    "integrity_score": 1.0
+  },
+  "results": [
+    {
+      "cite_key": "amann2020explainability",
+      "title": "Explainability for artificial intelligence in healthcare: a multidisciplinary perspective",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Explainability for artificial intelligence in healthcare: a multidisciplinary perspective'",
+      "relevance_score": 0.35
+    },
+    {
+      "cite_key": "zhao2026survey",
+      "title": "A Survey of Large Language Models",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'A Survey of Large Language Models'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "mesko2023imperative",
+      "title": "The imperative for regulatory oversight of large language models (or generative AI) in healthcare",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'The imperative for regulatory oversight of large language models (or generative AI) in healthcare'",
+      "relevance_score": 0.25
+    },
+    {
+      "cite_key": "asan2020artificial",
+      "title": "Artificial Intelligence and Human Trust in Healthcare: Focus on Clinicians",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Artificial Intelligence and Human Trust in Healthcare: Focus on Clinicians'",
+      "relevance_score": 0.2
+    },
+    {
+      "cite_key": "mennella2024ethical",
+      "title": "Ethical and regulatory challenges of AI technologies in healthcare: A narrative review",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Ethical and regulatory challenges of AI technologies in healthcare: A narrative review'",
+      "relevance_score": 0.2
+    },
+    {
+      "cite_key": "gao2023retrievalaugmented",
+      "title": "Retrieval-Augmented Generation for Large Language Models: A Survey",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'Retrieval-Augmented Generation for Large Language Models: A Survey'",
+      "relevance_score": 0.85
+    },
+    {
+      "cite_key": "veen2024adapted",
+      "title": "Adapted large language models can outperform medical experts in clinical text summarization",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Adapted large language models can outperform medical experts in clinical text summarization'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "kapoor2023leakage",
+      "title": "Leakage and the reproducibility crisis in machine-learning-based science",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Leakage and the reproducibility crisis in machine-learning-based science'",
+      "relevance_score": 0.4
+    },
+    {
+      "cite_key": "nori2023capabilities",
+      "title": "Capabilities of GPT-4 on Medical Challenge Problems",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'Capabilities of GPT-4 on Medical Challenge Problems'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "naveed2023comprehensive",
+      "title": "A Comprehensive Overview of Large Language Models",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'A Comprehensive Overview of Large Language Models'",
+      "relevance_score": 0.4
+    },
+    {
+      "cite_key": "huang2023survey",
+      "title": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions'",
+      "relevance_score": 0.75
+    },
+    {
+      "cite_key": "busch2025current",
+      "title": "Current applications and challenges in large language models for patient care: a systematic review",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Current applications and challenges in large language models for patient care: a systematic review'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "alber2025medical",
+      "title": "Medical large language models are vulnerable to data-poisoning attacks",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Medical large language models are vulnerable to data-poisoning attacks'",
+      "relevance_score": 0.35
+    },
+    {
+      "cite_key": "ge2024development",
+      "title": "Development of a liver disease\u2013specific large language model chat interface using retrieval-augmented generation",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Development of a liver disease\u2013specific large language model chat interface using retrieval-augmented generation'",
+      "relevance_score": 0.7
+    },
+    {
+      "cite_key": "augenstein2024factuality",
+      "title": "Factuality challenges in the era of large language models and opportunities for fact-checking",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Factuality challenges in the era of large language models and opportunities for fact-checking'",
+      "relevance_score": 0.6
+    },
+    {
+      "cite_key": "zhu2023large",
+      "title": "Large Language Models for Information Retrieval: A Survey",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'Large Language Models for Information Retrieval: A Survey'",
+      "relevance_score": 0.5
+    },
+    {
+      "cite_key": "ferber2025development",
+      "title": "Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Development and validation of an autonomous artificial intelligence agent for clinical decision-making in oncology'",
+      "relevance_score": 0.55
+    },
+    {
+      "cite_key": "ke2025retrieval",
+      "title": "Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Retrieval augmented generation for 10 large language models and its generalizability in assessing medical fitness'",
+      "relevance_score": 0.75
+    },
+    {
+      "cite_key": "carl2024large",
+      "title": "Large language model use in clinical oncology",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Large language model use in clinical oncology'",
+      "relevance_score": 0.35
+    },
+    {
+      "cite_key": "soudani2024fine",
+      "title": "Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Fine Tuning vs. Retrieval Augmented Generation for Less Popular Knowledge'",
+      "relevance_score": 0.65
+    },
+    {
+      "cite_key": "gilbert2024augmented",
+      "title": "Augmented non-hallucinating large language models as medical information curators",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Augmented non-hallucinating large language models as medical information curators'",
+      "relevance_score": 0.7
+    },
+    {
+      "cite_key": "xu2025evaluating",
+      "title": "Evaluating large language models on geospatial tasks: a multiple geospatial task benchmarking study",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Evaluating large language models on geospatial tasks: a multiple geospatial task benchmarking study'",
+      "relevance_score": 0.3
+    },
+    {
+      "cite_key": "mine2025benchmarking",
+      "title": "Benchmarking multimodal large language models on the dental licensing examination: Challenges with clinical image interpretation",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Benchmarking multimodal large language models on the dental licensing examination: Challenges with clinical image interpretation'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "guo2023fineval",
+      "title": "FinEval: A Chinese Financial Domain Knowledge Evaluation Benchmark for Large Language Models",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via DataCite: 'FinEval: A Chinese Financial Domain Knowledge Evaluation Benchmark for Large Language Models'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "min2025large",
+      "title": "Large Language Models for CAD-RADS 2.0 Extraction From Semi-Structured Coronary CT Angiography Reports: A Multi-Institutional Study",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "doi",
+      "details": "Confirmed via CrossRef: 'Large Language Models for CAD-RADS 2.0 Extraction From Semi-Structured Coronary CT Angiography Reports: A Multi-Institutional Study'",
+      "relevance_score": 0.35
+    },
+    {
+      "cite_key": "korom2025aibased",
+      "title": "AI-based Clinical Decision Support for Primary Care: A Real-World Study",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'AI-based Clinical Decision Support for Primary Care: A Real-World Study'",
+      "relevance_score": 0.45
+    },
+    {
+      "cite_key": "chen2024clinicalbench",
+      "title": "ClinicalBench: Can LLMs Beat Traditional ML Models in Clinical Prediction?",
+      "status": "verified",
+      "confidence": 1.0,
+      "method": "openalex",
+      "details": "Confirmed via OpenAlex: 'ClinicalBench: Can LLMs Beat Traditional ML Models in Clinical Prediction?'",
+      "relevance_score": 0.55
+    }
+  ]
+}
